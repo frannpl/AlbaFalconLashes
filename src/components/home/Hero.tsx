@@ -52,16 +52,16 @@ export function Hero() {
         <p className="text-gray-300 font-light text-sm md:text-base max-w-xl mx-auto mb-10 leading-relaxed">
           Especialistas en extensiones y lifting de pestañas, laminado de cejas y tratamientos de belleza diseñados para realzar tu mirada con elegancia y naturalidad.
         </p>
-        <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+        <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 w-full max-w-sm sm:max-w-none mx-auto">
           <a
             href="#reserva"
-            className="btn-luxury bg-af-pink text-af-black px-10 py-4 rounded-full text-sm uppercase tracking-widest font-semibold hover:bg-white transition-all transform hover:scale-105 inline-flex items-center group"
+            className="btn-luxury bg-af-pink text-af-black px-8 py-4 rounded-full text-sm uppercase tracking-widest font-semibold hover:bg-white transition-all transform hover:scale-105 flex justify-center items-center w-full sm:w-auto"
           >
             Reservar Cita
           </a>
           <a
             href="#servicios"
-            className="btn-luxury border border-white text-white px-8 py-3.5 rounded-full text-xs uppercase tracking-widest font-semibold hover:bg-white hover:text-af-black transition-colors w-full sm:w-auto"
+            className="btn-luxury border border-white text-white px-8 py-3.5 rounded-full text-xs uppercase tracking-widest font-semibold hover:bg-white hover:text-af-black transition-colors flex justify-center items-center w-full sm:w-auto"
           >
             Ver Servicios
           </a>
